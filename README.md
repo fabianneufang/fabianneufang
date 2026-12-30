@@ -4,4 +4,4 @@ Software Engineer at Wolters Kluwer.
 
 ## A little bit of Inspiration
 
-![inspirobot.me](https://generated.inspirobot.me/a/GWPXwjRRJx.jpg)
+![inspirobot.me](https://generated.inspirobot.me/a/wlPbXv7Yex.jpg)
